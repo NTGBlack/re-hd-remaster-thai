@@ -1,6 +1,6 @@
 # RE HD Remaster แปลไทย — Thai translation mod for Resident Evil HD Remaster
 
-**For Resident Evil / biohazard HD REMASTER (Steam, bhd.exe 1.1.0) · Windows · beta**
+**For Resident Evil / biohazard HD REMASTER (Steam, bhd.exe 1.1.0) · Windows · v1.0.0**
 
 mod แปลไทย **ทั้งเกม** ทำงานในเกมโดยตรง ไม่แก้ไฟล์เกม — Thai translation of the whole game, runs inside the game, no game file is changed.
 
@@ -34,7 +34,7 @@ mod แปลไทย **ทั้งเกม** ทำงานในเกม�
 ถอนการติดตั้ง: ลบ `d3dx9_43.dll` ข้าง `bhd.exe` และ `NTGBlack\thai`, `NTGBlack\fonts`, `NTGBlack\REHD_Thai.ini`
 ใช้ร่วมกับ [RE HD Remaster Cheat Menu](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) ได้
 
-**Beta:** แปลด้วยความช่วยเหลือของ AI และตรวจโดย NTGBlack เจอคำผิดหรือประโยคแปลก ๆ แคปหน้าจอแจ้งใน [Discord](https://discord.gg/U4ZAwR6mfP) ได้เลย (แนบ `NTGBlack\REHD_Thai_log.txt` ถ้าเป็นปัญหาการทำงาน)
+แปลด้วยความช่วยเหลือของ AI และตรวจโดย NTGBlack เจอคำผิดหรือประโยคแปลก ๆ แคปหน้าจอแจ้งใน [Discord](https://discord.gg/U4ZAwR6mfP) ได้เลย (แนบ `NTGBlack\REHD_Thai_log.txt` ถ้าเป็นปัญหาการทำงาน)
 
 ---
 
