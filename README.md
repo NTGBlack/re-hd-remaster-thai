@@ -6,7 +6,7 @@ mod แปลไทย **ทั้งเกม** ทำงานในเกม�
 
 ## ⬇️ ดาวน์โหลด / Download
 
-**[Latest release](https://github.com/NTGBlack/re-hd-remaster-thai/releases/latest)**: `RE_HD_Remaster_Thai_<version>.zip` (ตรวจค่า SHA-256 ใน release notes)
+**[Latest release](https://github.com/NTGBlack/re-hd-remaster-thai/releases/latest)** หรือ **[Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/277)**: `RE_HD_Remaster_Thai_<version>.zip` (ตรวจค่า SHA-256 ใน release notes)
 
 ![RE HD Remaster แปลไทย](assets/rehd-thai-title.jpg)
 ![บทสนทนาภาษาไทย](assets/rehd-thai-dialog.jpg)
@@ -45,6 +45,6 @@ A Thai translation mod for Resident Evil HD Remaster (Steam). One `d3dx9_43.dll`
 
 ## Links
 
-🌐 [Website](https://ntgblack.web.app/resident-evil-hd-remaster-thai) · 💬 [Discord](https://discord.gg/U4ZAwR6mfP) · 🧡 [Ko-fi](https://ko-fi.com/ntgblack)
+🟠 [Nexus Mods](https://www.nexusmods.com/residentevilbiohazardhdremaster/mods/277) · 🌐 [Website](https://ntgblack.web.app/resident-evil-hd-remaster-thai) · 💬 [Discord](https://discord.gg/U4ZAwR6mfP) · 🧡 [Ko-fi](https://ko-fi.com/ntgblack)
 
 Not affiliated with CAPCOM. Kanit font by Cadson Demak (SIL Open Font License 1.1). Uses MinHook (BSD-2-Clause). Mod source is not published.
