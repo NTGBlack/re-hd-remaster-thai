@@ -1,6 +1,6 @@
 # RE HD Remaster แปลไทย — Thai translation mod for Resident Evil HD Remaster
 
-**For Resident Evil / biohazard HD REMASTER (Steam, bhd.exe 1.1.0) · Windows · v1.0.0**
+**For Resident Evil / biohazard HD REMASTER (Steam, bhd.exe 1.1.0) · Windows · v1.0.1**
 
 mod แปลไทย **ทั้งเกม** ทำงานในเกมโดยตรง ไม่แก้ไฟล์เกม — Thai translation of the whole game, runs inside the game, no game file is changed.
 
