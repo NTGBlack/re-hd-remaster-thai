@@ -27,11 +27,11 @@ mod แปลไทย **ทั้งเกม** ทำงานในเกม�
 
 1. สำรองเซฟก่อน (`Steam\userdata\<id>\304240\remote`)
 2. Steam → คลิกขวาที่เกม → **Manage → Browse local files**
-3. แตกไฟล์ **ทั้งหมด** ลงโฟลเดอร์นั้น (`d3dx9_43.dll` อยู่ข้าง `bhd.exe` และมีโฟลเดอร์ `NTGBlack`)
+3. แตกไฟล์ **ทั้งหมด** ลงโฟลเดอร์นั้น (`d3dx9_43.dll` ไว้ในโฟลเดอร์เดียวกับ `bhd.exe` (ไฟล์ .exe ของเกม) และมีโฟลเดอร์ `NTGBlack`)
 4. เปิดเกม → **Options → Language → Display language** เลือก **ไทย** (อยู่ตำแหน่งเดิมของ English)
 
 ตั้งค่าใน `NTGBlack\REHD_Thai.ini`: `ItemNames=thai` (ค่าเริ่มต้น) หรือ `ItemNames=english` (ชื่อไอเทมเป็นอังกฤษ คำอธิบายเป็นไทย)
-ถอนการติดตั้ง: ลบ `d3dx9_43.dll` ข้าง `bhd.exe` และ `NTGBlack\thai`, `NTGBlack\fonts`, `NTGBlack\REHD_Thai.ini`
+ถอนการติดตั้ง: ลบ `d3dx9_43.dll` (ในโฟลเดอร์เดียวกับ `bhd.exe`) และ `NTGBlack\thai`, `NTGBlack\fonts`, `NTGBlack\REHD_Thai.ini`
 ใช้ร่วมกับ [RE HD Remaster Cheat Menu](https://github.com/NTGBlack/re-hd-remaster-cheat-menu) ได้
 
 แปลด้วยความช่วยเหลือของ AI และตรวจโดย NTGBlack เจอคำผิดหรือประโยคแปลก ๆ แคปหน้าจอแจ้งใน [Discord](https://discord.gg/U4ZAwR6mfP) ได้เลย (แนบ `NTGBlack\REHD_Thai_log.txt` ถ้าเป็นปัญหาการทำงาน)
@@ -40,7 +40,7 @@ mod แปลไทย **ทั้งเกม** ทำงานในเกม�
 
 ### English
 A Thai translation mod for Resident Evil HD Remaster (Steam). One `d3dx9_43.dll` plus the Thai text, images and the Kanit font in the `NTGBlack` folder. Text and images are replaced in memory while you play; no game file is changed.
-**Install:** back up your save → extract **everything** into the game folder (next to `bhd.exe`) → start the game → Options → Language → Display language → **ไทย** (it replaces English).
+**Install:** back up your save → extract **everything** into the game folder — the same folder as `bhd.exe` (the game's .exe) → start the game → Options → Language → Display language → **ไทย** (it replaces English).
 **Uninstall:** delete `d3dx9_43.dll` and `NTGBlack\thai`, `NTGBlack\fonts`, `NTGBlack\REHD_Thai.ini`. Works together with the RE HD Remaster Cheat Menu.
 
 ## Links
